@@ -1,5 +1,5 @@
-# Benzara E-Commerce AI Agent Pipeline
-An end-to-end automated AI agent pipeline that ingests raw vendor SKU data and sales logs (test data.xlsx) in a single command to produce marketplace-ready product listings, product-consistent lifestyle images, competitor price benchmarks, and an executive sales report.
+# Ecommerce-SKU-Agent-Pipeline
+### End-to-end LangGraph AI agent pipeline that ingests raw vendor & sales Excel workbooks to automate SKU copy generation, product-consistent lifestyle imagery, competitor price benchmarking, and Jul–Sep 2025 sales analytics in a single CLI command.
 
 ## 1. Track & Framework Used
 ### Track: Track A — Code-Based Agent
