@@ -36,18 +36,18 @@ TAVILY_API_KEY=optional_tavily_api_key
 ```
 
 ### Step 3: Run the Pipeline
-Execute the entire workflow from a single command:
-python main.py --input "test data.xlsx" --image-limit 5 --competitor-limit 10
-(To run all 25 SKUs without subset limits, change the flags to --image-limit 25 --competitor-limit 25.)
+#### Execute the entire workflow from a single command:
+#### python main.py --input "test data.xlsx" --image-limit 5 --competitor-limit 10
+#### (To run all 25 SKUs without subset limits, change the flags to --image-limit 25 --competitor-limit 25.)
 
 ### 3. Generated Outputs
-output/benzara_agent_output.xlsx: Multi-sheet workbook containing:
+#### output/benzara_agent_output.xlsx: Multi-sheet workbook containing:
 #### 1_Product_Content — Titles, descriptions, 5 key features, and formatted attributes for all 25 vendor SKUs.
 #### 2_Competitor_Benchmark — Comparable marketplace listings, price deltas, and competitive insights for 10 SKUs.
 #### 3_Sales_Summary_Insights — Realized revenue, unit totals, excluded order metrics, and 4 data-backed business insights across ~10,692 order lines.
 #### 4_Top_Performing_SKUs — Highest-revenue and highest-volume SKUs.
 #### 5_Low_Moving_SKUs — Slowest-moving SKUs requiring inventory/merchandising review.
-images/: Product-consistent lifestyle images named by SKU (BM349936.png – BM349940.png).
+#### images/: Product-consistent lifestyle images named by SKU (BM349936.png – BM349940.png).
 
 ### 4. Data Cleaning & Assumptions
 #### Direct Ingestion (Zero Manual Cleaning): test data.xlsx is read directly by nodes/data_loader.py; all cleaning and normalization happen inside the pipeline.
