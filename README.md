@@ -1,2 +1,16 @@
-# Ecommerce-SKU-Agent-Pipeline
-End-to-end LangGraph AI agent pipeline that ingests raw vendor &amp; sales Excel workbooks to automate SKU copy generation, product-consistent lifestyle imagery, competitor price benchmarking, and Jul–Sep 2025 sales analytics in a single CLI command.
+Sandeep_Tomar_AI_Agent_Test/
+├── main.py
+├── graph.py
+├── llm_client.py
+├── schemas.py
+├── requirements.txt
+├── .env
+├── README.md
+├── nodes/
+│   ├── data_loader.py
+│   ├── content_gen.py
+│   ├── image_gen.py
+│   ├── competitor_agent.py
+│   └── sales_analyst.py
+├── output/
+└── images/
