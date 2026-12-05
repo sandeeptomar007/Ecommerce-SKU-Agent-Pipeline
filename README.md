@@ -2,10 +2,10 @@
 ### End-to-end LangGraph AI agent pipeline that ingests raw vendor & sales Excel workbooks to automate SKU copy generation, product-consistent lifestyle imagery, competitor price benchmarking, and Jul–Sep 2025 sales analytics in a single CLI command.
 
 ## 1. Track & Framework Used
-### Track: Track A — Code-Based Agent
-### Orchestration: Python + LangGraph (StateGraph) for sequential, state-managed execution across 5 modular nodes.
-### LLM & Validation: Groq API (llama-3.3-70b-versatile / openai/gpt-oss-120b via langchain-groq) enforced with strict Pydantic JSON Schema outputs (with_structured_output) so every field is structured and grounded in vendor specs.
-### Image & Search Modules: Pillow / Fal.ai (Image URL 1 interior scene compositing) and DuckDuckGo / Tavily Search for live competitor benchmarking.
+#### Track: Track A — Code-Based Agent
+#### Orchestration: Python + LangGraph (StateGraph) for sequential, state-managed execution across 5 modular nodes.
+#### LLM & Validation: Groq API (llama-3.3-70b-versatile / openai/gpt-oss-120b via langchain-groq) enforced with strict Pydantic JSON Schema outputs (with_structured_output) so every field is structured and grounded in vendor specs.
+#### Image & Search Modules: Pillow / Fal.ai (Image URL 1 interior scene compositing) and DuckDuckGo / Tavily Search for live competitor benchmarking.
 
 ## Ecommerce-SKU-Agent-Pipeline/
 ### ├── main.py
@@ -32,7 +32,6 @@ Copy .env.example to .env and add your Groq API key:
 ```env
 GROQ_API_KEY=gsk_your_groq_api_key_here
 FAL_KEY=optional_fal_api_key
-TAVILY_API_KEY=optional_tavily_api_key
 ```
 
 ### Step 3: Run the Pipeline
